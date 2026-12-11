@@ -556,7 +556,7 @@
     <string name="ambient_pulse_enabled_title">息屏音乐律动</string>
     <string name="ambient_pulse_enabled_summary">在息屏显示界面显示音乐律动条</string>
     <string name="pulse_rounded_bars_title">圆角律动条</string>
-    <string name="pulse_rounded_bars_summary">以圆角样式显示音乐律动条</string>
+    <string name="pulse_rounded_bars_summary">条形脉冲顶部使用圆角</string>
     <string name="pulse_color">律动条颜色</string>
     <string name="pulse_color_lavalamp">熔岩灯</string>
     <string name="pulse_color_album">专辑封面取色</string>
@@ -570,7 +570,7 @@
     <string name="pulse_renderer_neon_glow">霓虹光效</string>
     <string name="pulse_renderer_retro_vu_meter">复古音量表</string>
     <string name="pulse_renderer_minimal_wave">极简波形</string>
-    <string name="pulse_renderer_sparkle">星光</string>
+    <string name="pulse_renderer_sparkle">朦胧星火</string>
     <string name="pulse_renderer_matrix">矩阵</string>
     <!-- Hide applist -->
     <string name="hide_applist_title">隐藏应用列表</string>
